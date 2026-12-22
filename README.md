@@ -2,7 +2,9 @@
 
 # FaceT · 切面
 
-**One source, many facets.** —— 一份源码，多个切面。
+**免费、离线、免安装的 Markdown（`.md`）文件阅读器与编辑器** —— 双击即开，看 MD 文件不用付费、不用登录、不联网、无广告。
+
+**One source, many facets.** —— 一份源码，多个切面：源码 / 渲染 / AST 三态同屏。
 
 **把 Markdown 的 AST 中间层做成一等公民的本地工作台。**
 A Markdown workbench that treats the AST as a first-class citizen —
@@ -26,9 +28,9 @@ FaceT 是一个**本地优先（local-first）、离线可用**的 Markdown 编�
 三个切面，点其中任何一个，另外两个跟随定位。AST 不是实现细节，而是你**可以直接
 查看、点击、操作，并作为导出与一切转换基准**的一等公民。
 
-关键词覆盖：`markdown editor` · `markdown reader` · `AST viewer` · `WYSIWYG` ·
-`three-pane` · `CommonMark 0.31.2` · `wikilink` · `backlinks` · `Electron` ·
-`offline-first` · `note-taking` · `zero-dependency`
+关键词覆盖：`markdown editor` · `markdown reader` · `markdown viewer` · `md 文件阅读器` ·
+`AST viewer` · `WYSIWYG` · `three-pane` · `CommonMark 0.31.2` · `wikilink` ·
+`backlinks` · `Electron` · `offline-first` · `note-taking` · `zero-dependency`
 
 如果你在寻找一个 **Typora alternative**：FaceT 是功能反推后的**独立实现**
 （未复制任何 Typora 源码，见[声明](#声明--disclaimer)），且额外提供 Typora
